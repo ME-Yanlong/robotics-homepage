@@ -1,12 +1,23 @@
 const publications = [
   {
-    title: "Industrial-grade trustworthy embodied system for power battery disassembly based on the disassembly NeuroSymbolic World Model",
-    authors: ["Yanlong Peng", "Zhigang Wang", "Yuping Zhang", "Pengxu Chang", "Ziwen He", "Ming Chen"],
+    title:
+      "Industrial-grade trustworthy embodied system for power battery disassembly based on the disassembly NeuroSymbolic World Model",
+    authors: [
+      "Yanlong Peng",
+      "Zhigang Wang",
+      "Yuping Zhang",
+      "Pengxu Chang",
+      "Ziwen He",
+      "Ming Chen",
+    ],
     venue: "Journal of Manufacturing Systems",
     year: 2026,
     url: "https://doi.org/10.1016/j.jmsy.2026.03.008",
     selected: 1,
-    distinction: ["First author · Q1 TOP · IF 14.9", "第一作者 · Q1 TOP · IF 14.9"],
+    distinction: [
+      "First author · Q1 TOP · IF 14.9",
+      "第一作者 · Q1 TOP · IF 14.9",
+    ],
     image: "assets/world-model.webp",
     summary: [
       "Proposes a disassembly neuro-symbolic world model that combines slow thinking through trustworthy multi-agent planning with fast thinking through a kinematics-informed neural network to complete complex multi-robot disassembly tasks in real industrial settings.",
@@ -14,8 +25,18 @@ const publications = [
     ],
   },
   {
-    title: "RobKiNet: Robotic Kinematics Informed Neural Network for Optimal Robot Configuration Prediction",
-    authors: ["Yanlong Peng", "Zhigang Wang", "Yisheng Zhang", "Pengxu Chang", "Ziwen He", "Kai Gu", "Hongshen Zhang", "Ming Chen"],
+    title:
+      "RobKiNet: Robotic Kinematics Informed Neural Network for Optimal Robot Configuration Prediction",
+    authors: [
+      "Yanlong Peng",
+      "Zhigang Wang",
+      "Yisheng Zhang",
+      "Pengxu Chang",
+      "Ziwen He",
+      "Kai Gu",
+      "Hongshen Zhang",
+      "Ming Chen",
+    ],
     venue: "Robotics and Autonomous Systems",
     year: 2026,
     url: "https://doi.org/10.1016/j.robot.2026.105541",
@@ -27,12 +48,23 @@ const publications = [
       "将可微运动学先验融入神经网络，预测满足任务约束的机器人构型，支持移动操作机器人的解耦控制和全身控制。",
     ],
     project: "https://sites.google.com/view/sjtu-robkinet",
-    video: "https://drive.google.com/file/d/1n3SaMumEeiGhDtIWkCp5CKOfuOzPZgJT/view",
+    video:
+      "https://drive.google.com/file/d/1n3SaMumEeiGhDtIWkCp5CKOfuOzPZgJT/view",
   },
   {
-    title: "Decoding RobKiNet: Insights into Efficient Training of Robotic Kinematics Informed Neural Network",
-    authors: ["Yanlong Peng", "Zhigang Wang", "Ziwen He", "Pengxu Chang", "Chuangchuang Zhou", "Yu Yan", "Ming Chen"],
-    venue: "2025 IEEE 21st International Conference on Automation Science and Engineering (CASE)",
+    title:
+      "Decoding RobKiNet: Insights into Efficient Training of Robotic Kinematics Informed Neural Network",
+    authors: [
+      "Yanlong Peng",
+      "Zhigang Wang",
+      "Ziwen He",
+      "Pengxu Chang",
+      "Chuangchuang Zhou",
+      "Yu Yan",
+      "Ming Chen",
+    ],
+    venue:
+      "2025 IEEE 21st International Conference on Automation Science and Engineering (CASE)",
     year: 2025,
     url: "https://doi.org/10.1109/case58245.2025.11164159",
     image: "assets/decoding-robkinet.webp",
@@ -42,9 +74,18 @@ const publications = [
     ],
   },
   {
-    title: "Embodied Intelligence in Disassembly: Multimodal Perception Cross-validation and Continual Learning in Neuro-Symbolic TAMP",
-    authors: ["Ziwen He", "Zhigang Wang", "Yanlong Peng", "Pengxu Chang", "Hong Yang", "Ming Chen"],
-    venue: "2025 IEEE 21st International Conference on Automation Science and Engineering (CASE)",
+    title:
+      "Embodied Intelligence in Disassembly: Multimodal Perception Cross-validation and Continual Learning in Neuro-Symbolic TAMP",
+    authors: [
+      "Ziwen He",
+      "Zhigang Wang",
+      "Yanlong Peng",
+      "Pengxu Chang",
+      "Hong Yang",
+      "Ming Chen",
+    ],
+    venue:
+      "2025 IEEE 21st International Conference on Automation Science and Engineering (CASE)",
     year: 2025,
     url: "https://doi.org/10.1109/CASE58245.2025.11163830",
     image: "assets/perception-cross-validation.webp",
@@ -54,8 +95,15 @@ const publications = [
     ],
   },
   {
-    title: "Experience-Driven NeuroSymbolic System for Efficient Robotic Bolt Disassembly",
-    authors: ["Pengxu Chang", "Zhigang Wang", "Yanlong Peng", "Ziwen He", "Ming Chen"],
+    title:
+      "Experience-Driven NeuroSymbolic System for Efficient Robotic Bolt Disassembly",
+    authors: [
+      "Pengxu Chang",
+      "Zhigang Wang",
+      "Yanlong Peng",
+      "Ziwen He",
+      "Ming Chen",
+    ],
     venue: "Batteries",
     year: 2025,
     url: "https://doi.org/10.3390/batteries11090332",
@@ -67,7 +115,16 @@ const publications = [
   },
   {
     title: "Automated TES analysis for polymer recycling via NeuroSymbolic AI",
-    authors: ["Yikang Li", "Zhigang Wang", "Ming Chen", "Junyuan Cao", "Nan Cai", "Yanlong Peng", "Yisheng Zhang", "Hongshen Zhang"],
+    authors: [
+      "Yikang Li",
+      "Zhigang Wang",
+      "Ming Chen",
+      "Junyuan Cao",
+      "Nan Cai",
+      "Yanlong Peng",
+      "Yisheng Zhang",
+      "Hongshen Zhang",
+    ],
     venue: "Process Safety and Environmental Protection",
     year: 2025,
     url: "https://doi.org/10.1016/j.psep.2025.108040",
@@ -78,8 +135,17 @@ const publications = [
     ],
   },
   {
-    title: "Robotic Autonomous Disassembly System for Automotive Power Battery Remanufacturing",
-    authors: ["Yanlong Peng", "Minxue Huang", "Dahai Meng", "Zhigang Wang", "Yisheng Zhang", "Kai Gu", "Ming Chen"],
+    title:
+      "Robotic Autonomous Disassembly System for Automotive Power Battery Remanufacturing",
+    authors: [
+      "Yanlong Peng",
+      "Minxue Huang",
+      "Dahai Meng",
+      "Zhigang Wang",
+      "Yisheng Zhang",
+      "Kai Gu",
+      "Ming Chen",
+    ],
     venue: "Advances in Remanufacturing 2024",
     year: 2025,
     url: "https://doi.org/10.1007/978-3-031-92425-5_6",
@@ -90,26 +156,48 @@ const publications = [
     ],
   },
   {
-    title: "Revolutionizing battery disassembly: The design and implementation of a battery disassembly autonomous mobile manipulator robot (BEAM-1)",
-    authors: ["Yanlong Peng", "Zhigang Wang", "Yisheng Zhang", "Shengmin Zhang", "Nan Cai", "Fan Wu", "Ming Chen"],
-    venue: "2024 IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)",
+    title:
+      "Revolutionizing battery disassembly: The design and implementation of a battery disassembly autonomous mobile manipulator robot (BEAM-1)",
+    authors: [
+      "Yanlong Peng",
+      "Zhigang Wang",
+      "Yisheng Zhang",
+      "Shengmin Zhang",
+      "Nan Cai",
+      "Fan Wu",
+      "Ming Chen",
+    ],
+    venue:
+      "2024 IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)",
     year: 2024,
     url: "https://doi.org/10.1109/iros58592.2024.10802225",
     selected: 2,
-    distinction: ["First author · Presented at IROS 2024", "第一作者 · IROS 2024 会议报告"],
-    presentation: "https://www.nsaihome.org.cn/en/uploadFile/image/20241018/2024101818200198198.pdf#page=2",
+    distinction: [
+      "First author · Presented at IROS 2024",
+      "第一作者 · IROS 2024 会议报告",
+    ],
+    presentation:
+      "https://www.nsaihome.org.cn/en/uploadFile/image/20241018/2024101818200198198.pdf#page=2",
     image: "assets/beam-1.webp",
     summary: [
       "Designs and implements a mobile manipulator that integrates perception, decision-making, control, verification, and learning, with validation on real battery packs.",
       "设计并实现 BEAM-1 自主移动操作机器人，集成感知、决策、控制、验证与学习，并在真实电池包上验证自主拆解。",
     ],
     project: "https://sites.google.com/view/sjtubeam-1/home",
-    video: "https://drive.google.com/file/d/1ansZbeTgrB1QKglTqeEzeRpGi1Fhco3I/view",
+    video: "#beam-demo",
   },
   {
-    title: "Boosting robot intelligence in practice: Enhancing robot task planning with large language models",
-    authors: ["Yisheng Zhang", "Zhigang Wang", "Shengmin Zhang", "Yanlong Peng", "Ming Chen"],
-    venue: "2023 8th International Conference on Robotics and Automation Engineering (ICRAE)",
+    title:
+      "Boosting robot intelligence in practice: Enhancing robot task planning with large language models",
+    authors: [
+      "Yisheng Zhang",
+      "Zhigang Wang",
+      "Shengmin Zhang",
+      "Yanlong Peng",
+      "Ming Chen",
+    ],
+    venue:
+      "2023 8th International Conference on Robotics and Automation Engineering (ICRAE)",
     year: 2023,
     url: "https://doi.org/10.1109/icrae59816.2023.10458574",
     image: "assets/llm-task-planning.webp",
@@ -120,8 +208,17 @@ const publications = [
     ],
   },
   {
-    title: "Design and implementation of a multifunctional screw disassembly workstation",
-    authors: ["Shengmin Zhang", "Yisheng Zhang", "Zhigang Wang", "Hengwei Zhang", "Kai Gu", "Yanlong Peng", "Ming Chen"],
+    title:
+      "Design and implementation of a multifunctional screw disassembly workstation",
+    authors: [
+      "Shengmin Zhang",
+      "Yisheng Zhang",
+      "Zhigang Wang",
+      "Hengwei Zhang",
+      "Kai Gu",
+      "Yanlong Peng",
+      "Ming Chen",
+    ],
     venue: "International Conference on Intelligent Robotics and Applications",
     year: 2023,
     url: "https://doi.org/10.1007/978-981-99-6501-4_43",
@@ -132,8 +229,18 @@ const publications = [
     ],
   },
   {
-    title: "An Accurate Activate Screw Detection Method for Automatic Electric Vehicle Battery Disassembly",
-    authors: ["Huaicheng Li", "Hengwei Zhang", "Yisheng Zhang", "Shengmin Zhang", "Yanlong Peng", "Zhigang Wang", "Huawei Song", "Ming Chen"],
+    title:
+      "An Accurate Activate Screw Detection Method for Automatic Electric Vehicle Battery Disassembly",
+    authors: [
+      "Huaicheng Li",
+      "Hengwei Zhang",
+      "Yisheng Zhang",
+      "Shengmin Zhang",
+      "Yanlong Peng",
+      "Zhigang Wang",
+      "Huawei Song",
+      "Ming Chen",
+    ],
     venue: "Batteries",
     year: 2023,
     url: "https://doi.org/10.3390/batteries9030187",

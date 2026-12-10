@@ -47,7 +47,11 @@ function publication(paper, featured = false) {
   const citation = document.createElement("cite");
   citation.textContent = paper.venue;
   venue.append(citation, `, ${paper.year}`);
-  if (featured) venue.append(" · ", bilingual(document.createElement("strong"), paper.distinction));
+  if (featured)
+    venue.append(
+      " · ",
+      bilingual(document.createElement("strong"), paper.distinction),
+    );
   details.append(heading, authors, venue);
 
   if (showSummary && paper.summary) {
@@ -75,14 +79,22 @@ function publication(paper, featured = false) {
   return item;
 }
 
-const selectedWorks = publications.filter((paper) => paper.selected).sort((a, b) => a.selected - b.selected);
-document.getElementById("selected-list").append(...selectedWorks.map((paper) => publication(paper, true)));
-document.getElementById("paper-list").append(...publications.map((paper) => publication(paper)));
+const selectedWorks = publications
+  .filter((paper) => paper.selected)
+  .sort((a, b) => a.selected - b.selected);
+document
+  .getElementById("selected-list")
+  .append(...selectedWorks.map((paper) => publication(paper, true)));
+document
+  .getElementById("paper-list")
+  .append(...publications.map((paper) => publication(paper)));
 
 function setLanguage(language) {
   document.documentElement.lang = language;
-  document.querySelector("nav").ariaLabel = language === "en" ? "Sections" : "页面栏目";
-  document.getElementById("language").ariaLabel = language === "en" ? "切换到中文" : "Switch to English";
+  document.querySelector("nav").ariaLabel =
+    language === "en" ? "Sections" : "页面栏目";
+  document.getElementById("language").ariaLabel =
+    language === "en" ? "切换到中文" : "Switch to English";
 }
 
 let savedLanguage;
@@ -106,9 +118,17 @@ function highlightSection() {
   const headerHeight = header.offsetHeight;
   let active = anchors[0];
   for (const link of anchors) {
-    if (document.querySelector(link.hash).getBoundingClientRect().top <= headerHeight + 58) active = link;
+    if (
+      document.querySelector(link.hash).getBoundingClientRect().top <=
+      headerHeight + 58
+    )
+      active = link;
   }
-  if (window.scrollY + window.innerHeight >= document.documentElement.scrollHeight - 2) active = anchors[anchors.length - 1];
+  if (
+    window.scrollY + window.innerHeight >=
+    document.documentElement.scrollHeight - 2
+  )
+    active = anchors[anchors.length - 1];
   for (const link of anchors) {
     if (link === active) link.setAttribute("aria-current", "location");
     else link.removeAttribute("aria-current");

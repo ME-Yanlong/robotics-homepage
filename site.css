@@ -10,20 +10,23 @@
   font-display: block;
 }
 
-﻿:root {
-  color: #494e52;
+@font-face {
+  font-family: "Noto Sans SC Latin";
+  src: url("assets/noto-sans-sc-latin.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: swap;
+}
+
+:root {
   background: #fff;
-  font:
-    18px/1.5 -apple-system,
-    ".SFNSText-Regular",
-    "San Francisco",
-    Roboto,
-    "Segoe UI",
-    "Helvetica Neue",
-    "Lucida Grande",
-    Arial,
-    sans-serif;
   scroll-padding-top: 84px;
+}
+
+html:lang(en) {
+  font-family:
+    "Noto Sans SC Latin", "Noto Sans SC", "Segoe UI", "Microsoft YaHei",
+    sans-serif;
 }
 
 * {
